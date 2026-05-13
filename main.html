@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Grade System</title>
+</head>
+<body>
+
+    <h1>Student Grades</h1>
+
+    <form method="POST">
+
+        <input type="text"
+        name="name"
+        placeholder="Student name">
+
+        <br><br>
+
+        <input type="number"
+        name="grade"
+        placeholder="Grade">
+
+        <br><br>
+
+        <button type="submit">
+            Save
+        </button>
+
+    </form>
+
+    <hr>
+
+    {% for student in students %}
+
+        <h2>{{ student.name }}</h2>
+
+        <p>Ball: {{ student.grade }}</p>
+
+        <p>Grade: {{ student.result }}</p>
+
+        <hr>
+
+    {% endfor %}
+
+</body>
+</html>
